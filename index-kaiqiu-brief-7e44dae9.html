@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>开球网 · 站点专题</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', Roboto, system-ui, -apple-system, sans-serif;
+            background-color: #f7f9fc;
+            color: #1e2a3a;
+            line-height: 1.7;
+        }
+
+        .hero {
+            background: linear-gradient(145deg, #0b1a2c 0%, #1f3a4f 100%);
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 4rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            left: -20%;
+            width: 80%;
+            height: 140%;
+            background: radial-gradient(circle at 30% 50%, rgba(90, 160, 210, 0.08), transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            color: #eef3f7;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero .sub {
+            font-size: 1.2rem;
+            color: #b3cddb;
+            max-width: 600px;
+            margin-top: 0.5rem;
+            font-weight: 300;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 1.2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 2rem;
+        }
+
+        .intro-block {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .section-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 2rem 2.5rem;
+            box-shadow: 0 4px 12px rgba(0, 20, 30, 0.04);
+            transition: box-shadow 0.2s ease;
+            border: 1px solid #e9edf2;
+        }
+
+        .section-card:hover {
+            box-shadow: 0 8px 24px rgba(0, 40, 60, 0.06);
+        }
+
+        .section-card h2 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+            color: #172b39;
+            border-left: 4px solid #3c7b9e;
+            padding-left: 1rem;
+        }
+
+        .section-card p {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            color: #2c3f50;
+        }
+
+        .section-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight-link {
+            color: #1e6b8f;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid #b8d4e3;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .highlight-link:hover {
+            color: #0a4b6b;
+            border-bottom-color: #0a4b6b;
+        }
+
+        .faq-summary {
+            background: #f0f4f8;
+            border-radius: 14px;
+            padding: 1.8rem 2.2rem;
+            margin-top: 1.5rem;
+            border-left: 4px solid #4f7e9c;
+        }
+
+        .faq-summary h3 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+            color: #1b3445;
+        }
+
+        .faq-summary ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .faq-summary li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #dce3ea;
+            display: flex;
+            gap: 0.6rem;
+        }
+
+        .faq-summary li:last-child {
+            border-bottom: none;
+        }
+
+        .faq-summary .q {
+            font-weight: 500;
+            color: #1f4d69;
+            min-width: 6rem;
+        }
+
+        .faq-summary .a {
+            color: #2a4052;
+        }
+
+        .page-footer {
+            text-align: center;
+            padding: 3rem 1.5rem 2.5rem;
+            background: #eef3f7;
+            margin-top: 2rem;
+            border-top: 1px solid #d6e0e9;
+        }
+
+        .page-footer p {
+            font-size: 0.95rem;
+            color: #3e5a6b;
+            margin-bottom: 0.3rem;
+        }
+
+        .page-footer .small-note {
+            font-size: 0.85rem;
+            color: #6a8396;
+        }
+
+        @media (max-width: 720px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .hero .sub {
+                font-size: 1rem;
+            }
+            .container {
+                padding: 2rem 1rem;
+            }
+            .section-card {
+                padding: 1.5rem 1.2rem;
+            }
+            .faq-summary {
+                padding: 1.2rem 1.2rem;
+            }
+            .faq-summary li {
+                flex-direction: column;
+                gap: 0.2rem;
+            }
+            .faq-summary .q {
+                min-width: auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                min-height: 50vh;
+                padding: 2.5rem 1rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <h1>开球网 · 专题</h1>
+        <div class="sub">从信息聚合到社区信任 · 一份站点背景说明</div>
+    </header>
+
+    <main class="container">
+        <div class="intro-block">
+
+            <div class="section-card">
+                <h2>缘起与定位</h2>
+                <p>
+                    <a href="https://index-kaiqiu.com" class="highlight-link">开球网</a> 最初围绕球类运动与社交信息整合而建立，经过多年发展，逐渐成为综合性的兴趣内容索引与讨论节点。网站的设计理念在于降低信息获取门槛——无论是赛事动态、场地推荐还是同好交流，都力求以清晰的结构呈现。需要说明的是，平台本身不生产原始赛事数据，而是汇集经核验的公开来源与用户贡献，并辅以编辑筛选，从而为访问者提供相对可靠的参考。
+                </p>
+                <p>
+                    从运营机制来看，站点设有基础的内容审核与用户反馈通道，对明显失实或违反社区准则的信息会进行标记或下架。这种人工与规则相结合的维护方式，虽不能做到完美无缺，但在同类站点中保持了较为稳定的可信度。你可以将这里看作一个带有筛选功能的起点，具体决策仍需结合多方信息。
+                </p>
+            </div>
+
+            <div class="section-card">
+                <h2>内容构成与可信说明</h2>
+                <p>
+                    站内信息主要涵盖三个层面：聚合类资讯（赛事日历、俱乐部概览）、用户生成内容（评述、约球贴、场地体验）以及编辑整理的基础百科式条目。对于涉及数据统计、历史记录的部分，页面通常会标注来源或更新时间，以便追溯。如果发现存疑之处，站方也提供了报告入口，承诺在合理周期内核查。
+                </p>
+                <p>
+                    值得注意的是，<a href="https://index-kaiqiu.com" class="highlight-link">开球网</a> 不介入任何形式的博彩或非法投注引导，也不为第三方商业推广背书。所有推荐性质的板块都会明确区分编辑推荐与用户自发推荐，避免误导。这种透明度在同类兴趣社区中较为少见，也是站点能够持续积累口碑的原因之一。
+                </p>
+            </div>
+
+            <div class="section-card">
+                <h2>适用场景与使用建议</h2>
+                <p>
+                    如果你正在寻找某个城市的业余球局、想了解某项运动的本地组织，或者需要快速核对赛事时间表，这里能够提供比搜索引擎更垂直的答案。对于深度爱好者，站内的讨论区与历史归档也值得翻阅——很多老玩家会在帖子里分享战术笔记或场地测评。
+                </p>
+                <p>
+                    当然，任何公开平台都无法完全避免滞后或偏差。建议在参加活动或做出重要判断前，通过站内提供的联系方式与组织者二次确认。把 <a href="https://index-kaiqiu.com" class="highlight-link">开球网</a> 当作一个可靠的信息枢纽，同时保持自己的判断力，这或许是最理想的使用姿态。
+                </p>
+
+                <div class="faq-summary">
+                    <h3>常见疑问摘录</h3>
+                    <ul>
+                        <li><span class="q">信息准确吗？</span><span class="a">站方会定期复核，但用户仍应自行核实关键细节。</span></li>
+                        <li><span class="q">需要注册吗？</span><span class="a">浏览大部分内容无需登录，参与互动则需注册账号。</span></li>
+                        <li><span class="q">如何反馈错误？</span><span class="a">每个内容页均设有“报告”按钮，也可联系站内管理员。</span></li>
+                        <li><span class="q">是否收费？</span><span class="a">目前所有基础功能免费，无隐藏费用。</span></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <p>— 本页面为站点介绍专题 · 内容基于公开资料整理 —</p>
+        <p class="small-note">如需直接访问，请使用上方链接或浏览器输入地址：index-kaiqiu.com</p>
+    </footer>
+</body>
+</html>
